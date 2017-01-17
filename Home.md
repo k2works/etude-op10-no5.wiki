@@ -1,2 +1,2 @@
 Welcome to the etude-op10-no5 wiki!
-[link](v0.1.0)
+[link](https://github.com/k2works/etude-op10-no5/releases/tag/v0.2.2)
